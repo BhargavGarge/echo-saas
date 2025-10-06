@@ -1,5 +1,5 @@
-import { Button } from "@workspace/ui/components/button"
-
+import { Button } from "@workspace/ui/components/button";
+import { add } from "../../../packages/math/src/add";
 export default function Page() {
   return (
     <div className="flex items-center justify-center min-h-svh">
@@ -7,6 +7,7 @@ export default function Page() {
         <h1 className="text-2xl font-bold">Hello World</h1>
         <Button size="sm">Button</Button>
       </div>
+      <p>{add(2, 2)}</p>
     </div>
-  )
+  );
 }
